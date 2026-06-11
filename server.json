@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rocnubie/7-0-mcp",
+  "title": "7-0 MCP",
+  "description": "7-0 is a free, no-signup browser game where players build a World Cup squad, survive seven knockout",
+  "version": "0.1.0",
+  "websiteUrl": "https://seteazero.com",
+  "repository": {
+    "url": "https://github.com/rocnubie/7-0-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/rocnubie/7-0-mcp/main/assets/hero.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "msa-7-0-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for 7-0 — canonical website knowledge for AI clients.",
+  "homepage": "https://seteazero.com",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "claude",
+    "cursor",
+    "windsurf",
+    "7-0",
+    "game"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
